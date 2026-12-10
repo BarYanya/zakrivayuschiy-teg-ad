@@ -68,6 +68,8 @@
 }
 
 .save-button__icon {
+  position: relative;
+  z-index: 1;
   width: 21px;
   height: 21px;
   flex-shrink: 0;
@@ -244,6 +246,9 @@
 }
 
 .button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   min-height: 38px;
   border: 2px solid #000;
   background-color: #fff;
@@ -251,27 +256,14 @@
   font-family: var(--accent-font), monospace;
   font-size: 14px;
   cursor: pointer;
+  transition: box-shadow 0.3s ease-in-out;
 }
 
 
 .card__like-button {
   width: 130px;
 }
-.like-icon .contour {
-  fill: #000;
-}
 
-.like-icon .main-body {
-  fill: transparent;
-}
-
-.like-icon .core {
-  fill: transparent;
-}
-
-.like-icon .sparks {
-  fill: transparent;
-}
 .like-icon .heart {
   transform-origin: center;
   transform-box: fill-box;
@@ -419,13 +411,6 @@
 
 /* Анимация общих кнопок */
 
-.button {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  transition: box-shadow 0.3s ease-in-out;
-}
-
 .button::before {
   content: "";
   position: absolute;
@@ -463,12 +448,6 @@
   outline-offset: 2px;
 }
 
-/* Дискетка при наведении */
-
-.save-button__icon {
-  position: relative;
-  z-index: 1;
-}
 
 .save-button:hover .save-button__icon {
   filter: invert(1);
